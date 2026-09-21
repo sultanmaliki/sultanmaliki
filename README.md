@@ -76,30 +76,17 @@ I build full-stack and AI/ML projects, and I'm working on making my engineering 
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white)
 ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=plastic&logo=Adobe%20Premiere%20Pro&logoColor=white)
 
-**Gaming**<br>
-![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=plastic&logo=steam&logoColor=white)
-![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=plastic&logo=epicgames&logoColor=white)
-![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=plastic&logo=xbox&logoColor=white)
-![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=plastic&logo=riotgames&logoColor=white)
-![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=plastic&logo=Ubisoft&logoColor=black)
-![EA](https://img.shields.io/badge/ea-%23000000.svg?style=plastic&logo=ea&logoColor=white)
-![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=plastic&logo=unity&logoColor=white)
-![NVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=plastic&logo=nVIDIA&logoColor=white)
-
 ## 📊 GitHub Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=sultanmaliki&theme=radical&hide_border=false&include_all_commits=true&count_private=true)
-![Streak stats](https://nirzak-streak-stats.vercel.app/?user=sultanmaliki&theme=radical&hide_border=false)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sultanmaliki&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![GitHub stats](https://github-readme-stats-eight-theta.vercel.app/api?username=sultanmaliki&theme=radical&count_private=true)
+![Top languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sultanmaliki&theme=radical&layout=compact)
+
+![Streak stats](https://streak-stats.demolab.com/?user=sultanmaliki&theme=radical)
 
 ## 🏆 Trophies
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=sultanmaliki&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+![Trophies](https://github-trophies.vercel.app/api?username=sultanmaliki&theme=radical)
 
 ## 💰 Support Me
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/liebeto)
-
----
-
-[![Visitors](https://visitcount.itsvg.in/api?id=sultanmaliki&icon=0&color=0)](https://visitcount.itsvg.in)
